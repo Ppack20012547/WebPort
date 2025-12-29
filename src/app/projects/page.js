@@ -45,9 +45,9 @@ const projects = [
     title: "WEBSITE TESTER",
     image: "/webtester.png",
     bullets: [
-      "จุดประสงค์: พัฒนาทักษะการสร้างเว็บไซต์และทดลองใช้เครื่องมือใหม่ ๆ",
-      "สิ่งที่ทำ: สร้างเว็บไซต์สำหรับ Portfolio",
-      "เครื่องมือที่ใช้: VS Code, JavaScript, Tailwind CSS, Next.js, React",
+      "จุดประสงค์: พัฒนาทักษะการสร้างเว็บไซต์และทดลองใช้เครื่องมือในการทดสอบเว็บไซต์",
+      "สิ่งที่ทำ: สร้างเว็บไซต์สำหรับ Portfolio และใช้เครื่องมือเพื่อทดสอบการทำงานของเว็บไซต์",
+      "เครื่องมือที่ใช้: HTML, CSS, JavaScript, PHP, MySQL",
     ],
     tags: ["HTML", "CSS", "JavaScript", "PHP", "MySQL"],
   },
